@@ -121,3 +121,14 @@ or transferred to, a formally registered nonprofit organization dedicated to
 maintaining and advancing the platform. The timing and structure of this transition
 will be determined as the project matures.
 
+---
+
+## Quick Start
+
+Once the source is uploaded, follow the instructions below
+
+1. **Install prerequisites:** JetBrains IntelliJ IDEA and JDK 17 (developed with OpenJDK 17.0.2). 
+2. **Clone the repo:** `git clone https://github.com/UltraWeb-Association/UltraWeb.git`
+3. **Open the project:** In IntelliJ IDEA, choose *File → Open*, select `UltraWeb/pom.xml`, and choose *Open as Project*. Wait for Maven to finish downloading dependencies.
+4. **Set the JDK:** Under *File → Project Structure → Project*, set the SDK to your JDK 17.
+5. **Run the app:** In the Maven tool window, double-click *Plugins → javafx → javafx:run*.
