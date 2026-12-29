@@ -125,7 +125,7 @@ will be determined as the project matures.
 
 ## Quick Start
 
-Once the source is uploaded, follow the instructions below to run the application.
+The source code is not yet uploaded but once it is, follow the instructions below to clone and run the application.
 
 1. **Install prerequisites:** JetBrains IntelliJ IDEA and JDK 17 (developed with OpenJDK 17.0.2). 
 2. **Clone the repo:** `git clone https://github.com/UltraWeb-Association/UltraWeb.git`
