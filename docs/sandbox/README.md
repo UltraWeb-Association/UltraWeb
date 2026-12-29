@@ -1,5 +1,7 @@
 # JavaScript Sandbox
 
+The WebView and HTMLEditor JavaScript is disabled which may result in strange page layouts. All other JavaScript is only accessed vua the nashorn engine which is sandboxed. Despite this, no JavaScript can be executed unless the use actually attempts to execute at which time it is always tested and if the test failes users will receive a message indentifying why it failed. The "Page" menu also contains a "JavaScript" item thatn can be checked or unchecked. When unchecked and the user attempts to execute code the attempt will be aborted.
+
 UltraWeb documents can contain JavaScript. The sandbox is designed to restrict what those scripts can do.
 
 > **Alpha software:** the sandbox reduces risk but does not make untrusted scripts safe. Only activate scripts you trust.
