@@ -5,7 +5,7 @@ UltraWeb (or GUI Doc) introduces a new class of **human consumable interactive m
 
 UltraWeb provides templates for articles, newsletters, outlines, lists, hubs, blogs, charts, graphs, and more. Helper dialogs and toolbars accelerate the creation process, making GUI documents a near universal medium for human expression, communication, and organization.
 
-UltraWeb is released under the **Apache License 2.0**, enabling broad adoption while protecting the Association from liability related to user?provided JavaScript.
+UltraWeb is released under the **Apache License 2.0**, enabling broad adoption while protecting the Association from liability related to user-provided JavaScript.
 
 ---
 
@@ -29,7 +29,7 @@ UltraWeb is the first embodiment of the U.S. patents titled **The GUI Document M
 - Documents are **JSON**, not markup.  
 - Editing is **visual**, not code driven.  
 - Behavior is added through **sandboxed JavaScript**, not browser embedded JS engines.  
-- Everything is **read?write** users can build, modify, and share documents easily.
+- Everything is **read-write** users can build, modify, and share documents easily.
 - Builtin content management features.
 
 UltraWeb aims to make document creation, app building, and interactive publishing accessible to everyone.
@@ -44,7 +44,7 @@ UltraWeb is in an early, exploratory, incubation phase. The current implementati
 - A JSON backed document format  
 - A drag and drop node system for building GUI documents  
 - A sandboxed JavaScript execution environment  
-- Autosave and file?backed page persistence  
+- Autosave and file-backed page persistence  
 - A local UltraWeb Server client for future server integration  
 - A growing set of templates and helper dialogs 
 - A content management system for projects and templates. 
@@ -125,7 +125,7 @@ will be determined as the project matures.
 
 ## Quick Start
 
-Once the source is uploaded, follow the instructions below
+Once the source is uploaded, follow the instructions below to run the application.
 
 1. **Install prerequisites:** JetBrains IntelliJ IDEA and JDK 17 (developed with OpenJDK 17.0.2). 
 2. **Clone the repo:** `git clone https://github.com/UltraWeb-Association/UltraWeb.git`
