@@ -262,5 +262,5 @@ repository's **Security** tab, and not in a public issue.
 - [JSON format](../json-format/README.md)
 - [Sandbox](../sandbox/README.md)
 - [Roadmap](../roadmap/README.md)
-- [Security](../security/README.md)
+- [Security](../../SECURITY.md)
 
