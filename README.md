@@ -119,10 +119,10 @@ These documents will expand as the project evolves.
 
 ## **About the UltraWeb Association**
 
-UltraWeb is currently developed by the UltraWeb Association, an informal project group.
-It is the intention of the developers that UltraWeb will eventually be sponsored by,
-or transferred to, a formally registered nonprofit organization dedicated to
-maintaining and advancing the platform. The timing and structure of this transition
+UltraWeb is currently developed by the UltraWeb Association registered in California,
+an informal project group. It is the intention of the developers that UltraWeb will
+eventually be sponsored by, or transferred to, a formally registered nonprofit organization
+dedicated to maintaining and advancing the platform. The timing and structure of this transition
 will be determined as the project matures.
 
 ---
