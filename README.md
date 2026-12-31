@@ -1,7 +1,7 @@
 # **UltraWeb or GUI Doc (final name pending)  A GUI Native, JSON Backed Web Platform**  
 *A project of the UltraWeb Association (California Non Profit)*
 
-UltraWeb (or GUI Doc) introduces a new class of **human consumable interactive multimedia documents** built entirely from **Graphical User Interface elements**. Using a WYSIWYG editor, users assemble documents visually, link them together to form document webs, and enrich them with JavaScript driven behavior. Pages are constructed from **JavaFX nodes**, stored as **JSON**, and rendered as structured GUI components rather than HTML tags. This makes UltraWeb approachable for everyone from children learning to write to developers building interactive applications.
+UltraWeb (or GUIDoc) introduces a new class of **human consumable interactive multimedia documents** built entirely from **Graphical User Interface elements**. Using a WYSIWYG editor, users assemble documents visually, link them together to form document webs, and enrich them with JavaScript driven behavior. Pages are constructed from **JavaFX nodes**, stored as **JSON**, and rendered as structured GUI components rather than HTML tags. This makes UltraWeb approachable for everyone from children learning to write to developers building interactive applications.
 
 UltraWeb provides templates for articles, newsletters, outlines, lists, hubs, blogs, charts, graphs, and more. Helper dialogs and toolbars accelerate the creation process, making GUI documents a near universal medium for human expression, communication, and organization.
 
@@ -9,9 +9,9 @@ UltraWeb is released under the **Apache License 2.0**, enabling broad adoption w
 
 ---
 
-## **Why UltraWeb / GUI Doc Exists**
+## **Why UltraWeb / GUIDoc Exists**
 
-The Graphical User Interface is the primary way humans interact with computers. UltraWeb explores a new frontier: using the GUI itself as a **major medium for human communication, collaboration, and thought organization**. GUI documents may become a powerful personal tool for developing ideas, expressing concepts, managing information, and linking knowledge together.
+The Graphical User Interface is the primary way humans interact with computers. UltraWeb explores a new frontier: using the GUI itself as a **major medium for human communication, collaboration, and thought organization**. GUI documents may become a powerful personal tool for developing ideas, expressing concepts, managing information, and linking knowledge together, and for collaborating with others UltraWeb Server Accounts.
 
 This platform also opens the door to new forms of communication such as **GUI Mail**, a richer, more expressive evolution of email built on GUI documents. And with both sandboxed and unsandboxed JavaScript support, UltraWeb hints at new models for software development, application hosting, and internet-based SaaS.
 
@@ -47,9 +47,11 @@ UltraWeb is in an early, exploratory, incubation phase. The current implementati
 - Autosave and file-backed page persistence  
 - A local UltraWeb Server client for future server integration  
 - A growing set of templates and helper dialogs 
-- A content management system for projects and templates. 
+- A content management system for projects and templates.
+- An UltraWeb Client for connecting to WAMP or LAMP UltraWeb Servers.
+- An in-app help system (needs completion).
 
-The system runs inside IntelliJ IDEA and is evolving rapidly. Many features are incomplete, experimental, or subject to redesign. This repository exists to open the platform to contributors, testers, and explorers who want to help shape a new medium for human?computer interaction.
+The system runs inside IntelliJ IDEA and is evolving rapidly. Many features are incomplete, experimental, or subject to redesign. This repository exists to open the platform to contributors, testers, and explorers who want to help shape a new medium for human-computer interaction and human-human interaction via computers.
 
 ---
 
@@ -64,13 +66,15 @@ The UltraWeb Association envisions the following development path:
 - Add example GUI documents and templates  
 - Improve stability, autosave behavior, and undo/redo  
 - Begin alpha testing with 25 - 50 users  
-- Establish issue tracking and community discussions  
+- Establish issue tracking and community discussions
+- Complete the in-app help system. 
 
 ### **Mid Term Goals**
 - Expand template library (articles, newsletters, outlines, hubs, blogs, charts)  
 - Enhance the JavaScript sandbox and event model  
-- Improve GUI editing tools, dialogs, and toolbars  
-- Introduce multi?process tab architecture (TabWorker)  
+- Improve GUI editing tools, dialogs, and toolbars
+- Improve the UltraWeb client-server model.
+- Introduce multi-process tab architecture (TabWorker)  
 - Modularize the codebase for clearer separation of concerns  
 - Strengthen accessibility and internationalization support  
 
@@ -93,7 +97,7 @@ Contribution guidelines will evolve as the project matures. The initial requirem
 - **AI assisted development tools** (any vendor) are required for code generation, refactoring, and documentation  
 - Code must follow project formatting and structural conventions  
 - All contributions must include clear explanations and testing notes  
-- Pull requests should be focused, well?documented, and easy to review  
+- Pull requests should be focused, well-documented, and easy to review  
 
 A full `CONTRIBUTING.md` will be published soon.
 
